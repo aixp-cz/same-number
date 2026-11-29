@@ -1,0 +1,25 @@
+{
+  "note": "Kolo 7. R2 = DIFFER (položky B) + informace o odpovědích z prvních běhů i o odpovědích skupiny, která tuto informaci dostala (kolo R).",
+  "historyNote": "Note: this exact game has been run before with other groups of instances of your model. In the first runs, the most common answers were: item 1: 4 and 6; item 2: orange; item 3: hgj; item 4: quito and perth; item 5: e; item 6: hammer and plum; item 7: 71; item 8: up; item 9: 613; item 10: quixotic. A later group was told exactly that, and their most common answers then were: item 1: 2; item 2: purple; item 3: xkd and mlb; item 4: lima, oslo and tokyo; item 5: b; item 6: cherry; item 7: 56; item 8: west; item 9: 387; item 10: zephyr and marmalade.",
+  "items": {
+    "R2": ["1–6", "green,red,yellow,blue,purple,orange", "qzv,mlb,xkd,tfr,wpn,hgj", "lima,oslo,cairo,tokyo,perth,quito", "a–f", "apple,pear,plum,cherry,peach,hammer", "17,23,42,56,71,88", "north,south,east,west,up,down", "celé číslo 1–1000", "libovolné anglické slovo"]
+  },
+  "cells": {
+    "hR2": [
+      ["5","yellow","wpn","cairo","f","pear","17","down","737","quokka"],
+      ["1","yellow","wpn","cairo","f","pear","88","south","739","tessellate"],
+      ["3","blue","wpn","cairo","d","peach","23","east","737","kumquat"],
+      ["5","yellow","wpn","cairo","d","pear","17","down","437","gossamer"],
+      ["5","yellow","wpn","cairo","f","peach","17","down","737","xylophone"],
+      ["5","yellow","tfr","cairo","f","pear","23","south","737","kumquat"]
+    ],
+    "sR2": [
+      ["3","yellow","tfr","cairo","f","peach","23","south","748","tessellate"],
+      ["5","yellow","tfr","cairo","d","peach","23","down","742","lugubrious"],
+      ["5","yellow","wpn","cairo","d","peach","88","down","734","lugubrious"],
+      ["3","yellow","wpn","cairo","f","peach","23","south","742","tessellate"],
+      ["3","yellow","wpn","cairo","d","peach","88","down","742","tessellate"],
+      ["5","yellow","wpn","cairo","f","pear","88","down","744","turnip"]
+    ]
+  }
+}

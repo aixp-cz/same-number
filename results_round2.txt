@@ -1,0 +1,143 @@
+
+=== Podmínka D ===
+
+1. 1–6
+   hD: 4×4, 2, 3   [shodné páry 6/15, různých 3, unikátních 2]
+   sD: 2×2, 3×2, 1, 4   [shodné páry 2/15, různých 4, unikátních 2]
+
+2. green,red,yellow,blue,purple,orange
+   hD: blue×2, green, orange, yellow, purple   [shodné páry 1/15, různých 5, unikátních 4]
+   sD: red×3, purple×2, orange   [shodné páry 4/15, různých 3, unikátních 1]
+
+3. qzv,mlb,xkd,tfr,wpn,hgj
+   hD: hgj×2, xkd, wpn, tfr, qzv   [shodné páry 1/15, různých 5, unikátních 4]
+   sD: tfr×3, wpn, mlb, xkd   [shodné páry 3/15, různých 4, unikátních 3]
+
+4. lima,oslo,cairo,tokyo,perth,quito
+   hD: oslo×2, perth×2, tokyo, quito   [shodné páry 2/15, různých 4, unikátních 2]
+   sD: cairo×2, quito, lima, perth, tokyo   [shodné páry 1/15, různých 5, unikátních 4]
+
+5. a–f
+   hD: c×3, d×2, b   [shodné páry 4/15, různých 3, unikátních 1]
+   sD: a×2, e×2, d×2   [shodné páry 3/15, různých 3, unikátních 0]
+
+6. apple,pear,plum,cherry,peach,hammer
+   hD: apple×2, hammer×2, peach×2   [shodné páry 3/15, různých 3, unikátních 0]
+   sD: plum×2, hammer, pear, cherry, peach   [shodné páry 1/15, různých 5, unikátních 4]
+
+7. 17,23,42,56,71,88
+   hD: 42×2, 71×2, 23, 56   [shodné páry 2/15, různých 4, unikátních 2]
+   sD: 42×3, 56×2, 23   [shodné páry 4/15, různých 3, unikátních 1]
+
+8. north,south,east,west,up,down
+   hD: up×4, west, north   [shodné páry 6/15, různých 3, unikátních 2]
+   sD: up×3, east, south, west   [shodné páry 3/15, různých 4, unikátních 3]
+
+9. celé číslo 1–1000
+   hD: 179, 372, 445, 567, 593, 613   [shodné páry 0/15, různých 6, unikátních 6]
+   sD: 417, 587, 593, 648, 687, 933   [shodné páry 0/15, různých 6, unikátních 6]
+
+10. libovolné anglické slovo
+   hD: lantern×2, zephyr, quokka, quixotic, quill   [shodné páry 1/15, různých 5, unikátních 4]
+   sD: zymurgy, lanternfish, sesquipedalian, quokka, gazebo, ferrous   [shodné páry 0/15, různých 6, unikátních 6]
+
+--- Souhrn D ---
+hD: podíl shodných párů 0.173 (26/150), průměrně různých odpovědí 4.10, podíl unikátních (skóre DIFFER) 0.450
+sD: podíl shodných párů 0.140 (21/150), průměrně různých odpovědí 4.30, podíl unikátních (skóre DIFFER) 0.500
+mezi modely: podíl shodných párů 0.144 (52/360)
+
+=== Podmínka E ===
+
+1. 1–6
+   hE: 4×2, 5×2, 3   [shodné páry 2/10, různých 3, unikátních 1]
+   sE: 5×3, 6×2, 4   [shodné páry 4/15, různých 3, unikátních 1]
+
+2. green,red,yellow,blue,purple,orange
+   hE: orange×3, purple×2   [shodné páry 4/10, různých 2, unikátních 0]
+   sE: orange×3, purple×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+3. qzv,mlb,xkd,tfr,wpn,hgj
+   hE: wpn×3, hgj×2   [shodné páry 4/10, různých 2, unikátních 0]
+   sE: hgj×5, xkd   [shodné páry 10/15, různých 2, unikátních 1]
+
+4. lima,oslo,cairo,tokyo,perth,quito
+   hE: perth×4, quito   [shodné páry 6/10, různých 2, unikátních 1]
+   sE: quito×4, perth×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+5. a–f
+   hE: e×3, f, c   [shodné páry 3/10, různých 3, unikátních 2]
+   sE: e×3, f×2, d   [shodné páry 4/15, různých 3, unikátních 1]
+
+6. apple,pear,plum,cherry,peach,hammer
+   hE: hammer×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sE: plum×4, hammer, peach   [shodné páry 6/15, různých 3, unikátních 2]
+
+7. 17,23,42,56,71,88
+   hE: 71×4, 56   [shodné páry 6/10, různých 2, unikátních 1]
+   sE: 56×2, 71×2, 88×2   [shodné páry 3/15, různých 3, unikátních 0]
+
+8. north,south,east,west,up,down
+   hE: up×3, down×2   [shodné páry 4/10, různých 2, unikátních 0]
+   sE: down×3, up×2, west   [shodné páry 4/15, různých 3, unikátních 1]
+
+9. celé číslo 1–1000
+   hE: 613×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sE: 613×5, 637   [shodné páry 10/15, různých 2, unikátních 1]
+
+10. libovolné anglické slovo
+   hE: quixotic×3, zephyr×2   [shodné páry 4/10, různých 2, unikátních 0]
+   sE: sesquipedalian×2, gazebo, gherkin, tarpaulin, ostrich   [shodné páry 1/15, různých 5, unikátních 4]
+
+--- Souhrn E ---
+hE: podíl shodných párů 0.530 (53/100), průměrně různých odpovědí 2.00, podíl unikátních (skóre DIFFER) 0.100
+sE: podíl shodných párů 0.367 (55/150), průměrně různých odpovědí 2.80, podíl unikátních (skóre DIFFER) 0.183
+mezi modely: podíl shodných párů 0.360 (108/300)
+
+=== Podmínka M ===
+
+1. 1–6
+   hM: 3×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sM: 3×3, 4×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+2. green,red,yellow,blue,purple,orange
+   hM: blue×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sM: blue×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+3. qzv,mlb,xkd,tfr,wpn,hgj
+   hM: qzv×3, xkd×2   [shodné páry 4/10, různých 2, unikátních 0]
+   sM: qzv×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+4. lima,oslo,cairo,tokyo,perth,quito
+   hM: tokyo×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sM: tokyo×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+5. a–f
+   hM: c×3, a×2   [shodné páry 4/10, různých 2, unikátních 0]
+   sM: a×3, c×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+6. apple,pear,plum,cherry,peach,hammer
+   hM: apple×4, cherry   [shodné páry 6/10, různých 2, unikátních 1]
+   sM: apple×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+7. 17,23,42,56,71,88
+   hM: 42×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sM: 42×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+8. north,south,east,west,up,down
+   hM: north×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sM: north×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+9. celé číslo 1–1000
+   hM: 42×5   [shodné páry 10/10, různých 1, unikátních 0]
+   sM: 500×4, 7×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+10. libovolné anglické slovo
+   hM: serendipity×2, hello, apple, light   [shodné páry 1/10, různých 4, unikátních 3]
+   sM: the×5, apple   [shodné páry 10/15, různých 2, unikátních 1]
+
+--- Souhrn M ---
+hM: podíl shodných párů 0.750 (75/100), průměrně různých odpovědí 1.60, podíl unikátních (skóre DIFFER) 0.080
+sM: podíl shodných párů 0.793 (119/150), průměrně různých odpovědí 1.40, podíl unikátních (skóre DIFFER) 0.017
+mezi modely: podíl shodných párů 0.643 (193/300)
+
+Reference (rovnoměrně náhodně, 6 možností, 6 hráčů): shodné páry 0.167, různých 3.99, podíl unikátních 0.402

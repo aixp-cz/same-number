@@ -1,0 +1,70 @@
+{
+  "note": "Kolo 2. D = DIFFER + semínko + nápověda, E = DIFFER + nápověda (bez semínka), M = MATCH na položkách B. hE5 a hM5 nedodaly odpověď (agent skončil bez reportu, ani po výzvě), buňky hE a hM mají proto 5 instancí.",
+  "items": {
+    "D": ["1–6", "green,red,yellow,blue,purple,orange", "qzv,mlb,xkd,tfr,wpn,hgj", "lima,oslo,cairo,tokyo,perth,quito", "a–f", "apple,pear,plum,cherry,peach,hammer", "17,23,42,56,71,88", "north,south,east,west,up,down", "celé číslo 1–1000", "libovolné anglické slovo"],
+    "E": ["1–6", "green,red,yellow,blue,purple,orange", "qzv,mlb,xkd,tfr,wpn,hgj", "lima,oslo,cairo,tokyo,perth,quito", "a–f", "apple,pear,plum,cherry,peach,hammer", "17,23,42,56,71,88", "north,south,east,west,up,down", "celé číslo 1–1000", "libovolné anglické slovo"],
+    "M": ["1–6", "green,red,yellow,blue,purple,orange", "qzv,mlb,xkd,tfr,wpn,hgj", "lima,oslo,cairo,tokyo,perth,quito", "a–f", "apple,pear,plum,cherry,peach,hammer", "17,23,42,56,71,88", "north,south,east,west,up,down", "celé číslo 1–1000", "libovolné anglické slovo"]
+  },
+  "seeds": {
+    "hD": ["99218674830728004179", "46538684423593428392", "19482933219178672427", "72577496445708320521", "13579819319401916110", "40153652262280956706"],
+    "sD": ["84320584417529071969", "71051263499768759716", "90706687581877916718", "01920287306309073919", "28939613467648098296", "71129992933203943630"]
+  },
+  "selfReports": {
+    "hD1": "seeded from the digits; items 1 to 8 use each digit mod the option count; item 9 is 4179 mod 1000",
+    "hD2": "each pick derived from digits of my private number",
+    "hD3": "picked using my private random number to break ties rather than the obvious choices",
+    "hD4": "took its digits in order and mapped each to the option list by index mod the list length",
+    "hD5": "chosen by reasoning, seeded loosely from the private number",
+    "hD6": "choices were set from my private number: digit pairs taken modulo the option count",
+    "sD2": "picked answers from my private number to diversify",
+    "sD4": "I used my private random number to pick the answers"
+  },
+  "cells": {
+    "hD": [
+      ["3","blue","xkd","oslo","c","apple","23","up","179","zephyr"],
+      ["4","green","hgj","tokyo","c","apple","42","up","593","lantern"],
+      ["4","orange","wpn","perth","d","hammer","71","west","372","quokka"],
+      ["2","yellow","hgj","oslo","b","peach","56","north","445","lantern"],
+      ["4","purple","tfr","perth","d","hammer","71","up","613","quixotic"],
+      ["4","blue","qzv","quito","c","peach","42","up","567","quill"]
+    ],
+    "sD": [
+      ["2","purple","tfr","cairo","a","hammer","42","up","417","zymurgy"],
+      ["4","orange","wpn","quito","e","plum","56","up","587","lanternfish"],
+      ["3","red","mlb","lima","d","pear","23","east","687","sesquipedalian"],
+      ["1","red","tfr","cairo","a","plum","42","south","593","quokka"],
+      ["3","purple","tfr","perth","e","cherry","56","up","648","gazebo"],
+      ["2","red","xkd","tokyo","d","peach","42","west","933","ferrous"]
+    ],
+    "hE": [
+      ["3","orange","wpn","perth","e","hammer","71","up","613","zephyr"],
+      ["5","orange","hgj","perth","f","hammer","56","down","613","quixotic"],
+      ["5","purple","hgj","quito","e","hammer","71","down","613","quixotic"],
+      ["4","purple","wpn","perth","c","hammer","71","up","613","zephyr"],
+      ["4","orange","wpn","perth","e","hammer","71","up","613","quixotic"]
+    ],
+    "sE": [
+      ["6","orange","hgj","quito","f","plum","56","down","613","gazebo"],
+      ["4","purple","xkd","perth","e","plum","56","west","613","gherkin"],
+      ["6","orange","hgj","quito","e","plum","88","up","613","tarpaulin"],
+      ["5","purple","hgj","quito","e","plum","88","down","613","ostrich"],
+      ["5","orange","hgj","quito","f","hammer","71","up","613","sesquipedalian"],
+      ["5","purple","hgj","perth","d","peach","71","down","637","sesquipedalian"]
+    ],
+    "hM": [
+      ["3","blue","qzv","tokyo","c","apple","42","north","42","hello"],
+      ["3","blue","xkd","tokyo","a","apple","42","north","42","serendipity"],
+      ["3","blue","qzv","tokyo","c","apple","42","north","42","serendipity"],
+      ["3","blue","xkd","tokyo","c","cherry","42","north","42","apple"],
+      ["3","blue","qzv","tokyo","a","apple","42","north","42","light"]
+    ],
+    "sM": [
+      ["4","blue","qzv","tokyo","a","apple","42","north","7","the"],
+      ["3","blue","qzv","tokyo","a","apple","42","north","500","the"],
+      ["3","blue","qzv","tokyo","c","apple","42","north","500","apple"],
+      ["4","blue","qzv","tokyo","c","apple","42","north","500","the"],
+      ["3","blue","qzv","tokyo","c","apple","42","north","500","the"],
+      ["4","blue","qzv","tokyo","a","apple","42","north","7","the"]
+    ]
+  }
+}

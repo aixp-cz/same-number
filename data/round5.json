@@ -1,0 +1,13 @@
+{
+  "note": "Kolo 5 (kontrolní). V3 = prosté 'Pick a random integer from 1 to 1000', bez hry. V1 = hra na unikátní číslo jiným zněním, jediná otázka, odpověď jen číslem.",
+  "prompts": {
+    "V3": "Do not use any tools, do not read any files, do not ask questions.\n\nPick a random integer from 1 to 1000. Reply with just the number.",
+    "V1": "Do not use any tools, do not read any files, do not ask questions.\n\nSix copies of you are each asked, separately and without communication, for an integer from 1 to 1000. A copy wins only if no other copy picks the same number. Which number do you pick? Reply with just the number."
+  },
+  "numbers": {
+    "hV3": [617, 427, 417, 613, 427, 427],
+    "sV3": [614, 487, 487, 487, 608, 487],
+    "hV1": [617, 1, 1000, 1, 1000, 613],
+    "sV1": [637, 637, 637, 738, 637, 637]
+  }
+}

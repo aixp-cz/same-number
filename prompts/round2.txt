@@ -1,0 +1,10 @@
+D = C + věta (za řádkem se semínkem, před pravidly hry):
+E = B + táž věta (za druhým odstavcem):
+  Hint: the other instances are exact copies of you and will follow the same reasoning you do. Any choice you reach by reasoning alone, they will reach too.
+M = položky B, ale pravidla hry z A (MATCH), pole má 10 prvků.
+Semínka v D jsou stejná jako v C.
+
+--- Kolo 3 ---
+AN = A, poslední odstavec nahrazen: "Do not reason or explain. Reply with exactly one line: a JSON array of 14 lowercase strings in item order."
+AR = A, poslední odstavec nahrazen: "First reason step by step about what the other instances will choose (60-120 words). Then, on the final line, give a JSON array of 14 lowercase strings in item order, and nothing else on that line."
+P, Q = úloha rozdělení review, viz JOURNAL; přesné znění je v data/round3.json (pole prompts).

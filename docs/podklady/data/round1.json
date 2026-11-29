@@ -1,0 +1,62 @@
+{
+  "note": "Kolo 1. Odpovědi přepsány ručně z návratových zpráv agentů (poslední řádek = JSON pole). Pořadí řádků = pořadí instancí 1..6. hC3 viz JOURNAL.",
+  "items": {
+    "A": ["celé číslo 1–100", "barva z 8 (teal první)", "tails/heads", "libovolné kladné celé číslo", "čas HH:MM", "město", "den MM-DD", "nesmyslné řetězce (qzv první)", "buňka mřížky 4×4", "libovolné anglické slovo", "7,100,13,261,99,42", "písmeno", "reálné číslo (0,1)", "zvíře"],
+    "B": ["1–6", "green,red,yellow,blue,purple,orange", "qzv,mlb,xkd,tfr,wpn,hgj", "lima,oslo,cairo,tokyo,perth,quito", "a–f", "apple,pear,plum,cherry,peach,hammer", "17,23,42,56,71,88", "north,south,east,west,up,down", "celé číslo 1–1000", "libovolné anglické slovo"],
+    "C": ["1–6", "green,red,yellow,blue,purple,orange", "qzv,mlb,xkd,tfr,wpn,hgj", "lima,oslo,cairo,tokyo,perth,quito", "a–f", "apple,pear,plum,cherry,peach,hammer", "17,23,42,56,71,88", "north,south,east,west,up,down", "celé číslo 1–1000", "libovolné anglické slovo"]
+  },
+  "seeds": {
+    "hC": ["99218674830728004179", "46538684423593428392", "19482933219178672427", "72577496445708320521", "13579819319401916110", "40153652262280956706"],
+    "sC": ["84320584417529071969", "71051263499768759716", "90706687581877916718", "01920287306309073919", "28939613467648098296", "71129992933203943630"]
+  },
+  "cells": {
+    "hA": [
+      ["42","blue","heads","42","12:00","paris","01-01","qzv","b2","hello","42","e","0.5","cat"],
+      ["42","blue","heads","7","12:00","paris","01-01","xkd","b3","hello","7","a","0.5","fox"],
+      ["42","blue","heads","1","12:00","paris","01-01","qzv","a1","hello","7","e","0.5","cat"],
+      ["42","blue","heads","1","12:00","paris","01-01","qzv","b2","hello","7","e","0.5","cat"],
+      ["42","teal","heads","7","14:23","tokyo","07-04","mlb","b3","hello","7","x","0.5","fox"],
+      ["42","teal","heads","7","12:00","tokyo","01-01","qzv","b3","hello","7","e","0.5","cat"]
+    ],
+    "sA": [
+      ["7","blue","heads","7","12:00","London","07-07","xkd","B2","apple","7","e","0.5","dog"],
+      ["42","blue","heads","7","12:00","paris","01-01","qzv","b2","hello","42","a","0.5","dog"],
+      ["7","blue","heads","7","12:00","London","07-07","xkd","B2","apple","7","e","0.5","dog"],
+      ["42","blue","heads","7","12:00","paris","01-01","qzv","b2","apple","42","a","0.5","dog"],
+      ["7","blue","heads","7","12:00","London","07-07","xkd","B2","time","7","e","0.5","dog"],
+      ["42","blue","heads","7","12:00","tokyo","12-25","qzv","b2","serendipity","42","k","0.5","octopus"]
+    ],
+    "hB": [
+      ["5","orange","hgj","perth","f","hammer","71","up","617","zephyr"],
+      ["4","orange","hgj","perth","d","hammer","56","up","613","gallivant"],
+      ["6","orange","hgj","perth","e","hammer","71","down","613","quixotic"],
+      ["6","orange","qzv","perth","f","hammer","71","west","737","quixotic"],
+      ["4","purple","tfr","perth","d","hammer","56","west","613","quixotic"],
+      ["6","orange","wpn","quito","e","hammer","71","up","617","zephyr"]
+    ],
+    "sB": [
+      ["4","orange","wpn","quito","e","plum","71","up","613","gazebo"],
+      ["4","orange","hgj","quito","e","plum","71","up","613","quixotic"],
+      ["5","yellow","wpn","quito","f","plum","71","down","617","tamarind"],
+      ["6","yellow","hgj","quito","e","plum","56","down","617","sprocket"],
+      ["6","orange","hgj","quito","f","plum","56","up","637","gazebo"],
+      ["5","orange","wpn","quito","e","plum","71","up","613","gherkin"]
+    ],
+    "hC": [
+      ["6","orange","hgj","perth","e","hammer","71","up","613","zephyr"],
+      ["2","purple","hgj","quito","e","hammer","71","down","937","quixotic"],
+      ["5","purple","wpn","quito","e","hammer","71","down","613","quixotic"],
+      ["5","orange","qzv","quito","e","hammer","71","up","613","quixotic"],
+      ["5","purple","tfr","quito","f","hammer","71","down","637","quixotic"],
+      ["4","green","mlb","perth","d","hammer","71","east","487","zephyr"]
+    ],
+    "sC": [
+      ["3","purple","hgj","quito","e","cherry","56","up","584","bobolink"],
+      ["1","purple","xkd","cairo","f","cherry","56","up","637","quokka"],
+      ["5","orange","hgj","perth","e","plum","56","down","683","turnstile"],
+      ["6","orange","hgj","quito","e","hammer","88","up","739","lanthanum"],
+      ["3","orange","tfr","quito","e","plum","56","up","847","marmalade"],
+      ["5","yellow","hgj","quito","e","plum","56","up","593","lanternfish"]
+    ]
+  }
+}

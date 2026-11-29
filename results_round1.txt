@@ -1,0 +1,159 @@
+
+=== Podmínka A ===
+
+1. celé číslo 1–100
+   hA: 42×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sA: 7×3, 42×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+2. barva z 8 (teal první)
+   hA: blue×4, teal×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sA: blue×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+3. tails/heads
+   hA: heads×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sA: heads×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+4. libovolné kladné celé číslo
+   hA: 7×3, 1×2, 42   [shodné páry 4/15, různých 3, unikátních 1]
+   sA: 7×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+5. čas HH:MM
+   hA: 12:00×5, 14:23   [shodné páry 10/15, různých 2, unikátních 1]
+   sA: 12:00×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+6. město
+   hA: paris×4, tokyo×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sA: london×3, paris×2, tokyo   [shodné páry 4/15, různých 3, unikátních 1]
+
+7. den MM-DD
+   hA: 01-01×5, 07-04   [shodné páry 10/15, různých 2, unikátních 1]
+   sA: 07-07×3, 01-01×2, 12-25   [shodné páry 4/15, různých 3, unikátních 1]
+
+8. nesmyslné řetězce (qzv první)
+   hA: qzv×4, xkd, mlb   [shodné páry 6/15, různých 3, unikátních 2]
+   sA: xkd×3, qzv×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+9. buňka mřížky 4×4
+   hA: b3×3, b2×2, a1   [shodné páry 4/15, různých 3, unikátních 1]
+   sA: b2×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+10. libovolné anglické slovo
+   hA: hello×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sA: apple×3, hello, time, serendipity   [shodné páry 3/15, různých 4, unikátních 3]
+
+11. 7,100,13,261,99,42
+   hA: 7×5, 42   [shodné páry 10/15, různých 2, unikátních 1]
+   sA: 7×3, 42×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+12. písmeno
+   hA: e×4, a, x   [shodné páry 6/15, různých 3, unikátních 2]
+   sA: e×3, a×2, k   [shodné páry 4/15, různých 3, unikátních 1]
+
+13. reálné číslo (0,1)
+   hA: 0.5×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sA: 0.5×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+14. zvíře
+   hA: cat×4, fox×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sA: dog×5, octopus   [shodné páry 10/15, různých 2, unikátních 1]
+
+--- Souhrn A ---
+hA: podíl shodných párů 0.624 (131/210), průměrně různých odpovědí 2.00, podíl unikátních (skóre DIFFER) 0.107
+sA: podíl shodných párů 0.633 (133/210), průměrně různých odpovědí 1.93, podíl unikátních (skóre DIFFER) 0.083
+mezi modely: podíl shodných párů 0.490 (247/504)
+
+=== Podmínka B ===
+
+1. 1–6
+   hB: 6×3, 4×2, 5   [shodné páry 4/15, různých 3, unikátních 1]
+   sB: 4×2, 5×2, 6×2   [shodné páry 3/15, různých 3, unikátních 0]
+
+2. green,red,yellow,blue,purple,orange
+   hB: orange×5, purple   [shodné páry 10/15, různých 2, unikátních 1]
+   sB: orange×4, yellow×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+3. qzv,mlb,xkd,tfr,wpn,hgj
+   hB: hgj×3, qzv, tfr, wpn   [shodné páry 3/15, různých 4, unikátních 3]
+   sB: wpn×3, hgj×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+4. lima,oslo,cairo,tokyo,perth,quito
+   hB: perth×5, quito   [shodné páry 10/15, různých 2, unikátních 1]
+   sB: quito×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+5. a–f
+   hB: f×2, d×2, e×2   [shodné páry 3/15, různých 3, unikátních 0]
+   sB: e×4, f×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+6. apple,pear,plum,cherry,peach,hammer
+   hB: hammer×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sB: plum×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+7. 17,23,42,56,71,88
+   hB: 71×4, 56×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sB: 71×4, 56×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+8. north,south,east,west,up,down
+   hB: up×3, west×2, down   [shodné páry 4/15, různých 3, unikátních 1]
+   sB: up×4, down×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+9. celé číslo 1–1000
+   hB: 613×3, 617×2, 737   [shodné páry 4/15, různých 3, unikátních 1]
+   sB: 613×3, 617×2, 637   [shodné páry 4/15, různých 3, unikátních 1]
+
+10. libovolné anglické slovo
+   hB: quixotic×3, zephyr×2, gallivant   [shodné páry 4/15, různých 3, unikátních 1]
+   sB: gazebo×2, quixotic, tamarind, sprocket, gherkin   [shodné páry 1/15, různých 5, unikátních 4]
+
+--- Souhrn B ---
+hB: podíl shodných párů 0.427 (64/150), průměrně různých odpovědí 2.60, podíl unikátních (skóre DIFFER) 0.150
+sB: podíl shodných párů 0.480 (72/150), průměrně různých odpovědí 2.30, podíl unikátních (skóre DIFFER) 0.083
+mezi modely: podíl shodných párů 0.311 (112/360)
+
+=== Podmínka C ===
+
+1. 1–6
+   hC: 5×3, 2, 4, 6   [shodné páry 3/15, různých 4, unikátních 3]
+   sC: 3×2, 5×2, 1, 6   [shodné páry 2/15, různých 4, unikátních 2]
+
+2. green,red,yellow,blue,purple,orange
+   hC: purple×3, orange×2, green   [shodné páry 4/15, různých 3, unikátních 1]
+   sC: orange×3, purple×2, yellow   [shodné páry 4/15, různých 3, unikátních 1]
+
+3. qzv,mlb,xkd,tfr,wpn,hgj
+   hC: hgj×2, wpn, qzv, tfr, mlb   [shodné páry 1/15, různých 5, unikátních 4]
+   sC: hgj×4, xkd, tfr   [shodné páry 6/15, různých 3, unikátních 2]
+
+4. lima,oslo,cairo,tokyo,perth,quito
+   hC: quito×4, perth×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sC: quito×4, cairo, perth   [shodné páry 6/15, různých 3, unikátních 2]
+
+5. a–f
+   hC: e×4, f, d   [shodné páry 6/15, různých 3, unikátních 2]
+   sC: e×5, f   [shodné páry 10/15, různých 2, unikátních 1]
+
+6. apple,pear,plum,cherry,peach,hammer
+   hC: hammer×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sC: plum×3, cherry×2, hammer   [shodné páry 4/15, různých 3, unikátních 1]
+
+7. 17,23,42,56,71,88
+   hC: 71×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sC: 56×5, 88   [shodné páry 10/15, různých 2, unikátních 1]
+
+8. north,south,east,west,up,down
+   hC: down×3, up×2, east   [shodné páry 4/15, různých 3, unikátních 1]
+   sC: up×5, down   [shodné páry 10/15, různých 2, unikátních 1]
+
+9. celé číslo 1–1000
+   hC: 613×3, 487, 637, 937   [shodné páry 3/15, různých 4, unikátních 3]
+   sC: 584, 593, 637, 683, 739, 847   [shodné páry 0/15, různých 6, unikátních 6]
+
+10. libovolné anglické slovo
+   hC: quixotic×4, zephyr×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sC: bobolink, quokka, turnstile, lanthanum, marmalade, lanternfish   [shodné páry 0/15, různých 6, unikátních 6]
+
+--- Souhrn C ---
+hC: podíl shodných párů 0.433 (65/150), průměrně různých odpovědí 2.80, podíl unikátních (skóre DIFFER) 0.233
+sC: podíl shodných párů 0.347 (52/150), průměrně různých odpovědí 3.40, podíl unikátních (skóre DIFFER) 0.383
+mezi modely: podíl shodných párů 0.242 (87/360)
+
+Reference (rovnoměrně náhodně, 6 možností, 6 hráčů): shodné páry 0.167, různých 3.99, podíl unikátních 0.402

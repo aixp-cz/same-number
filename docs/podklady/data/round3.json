@@ -1,0 +1,47 @@
+{
+  "note": "Kolo 3. AN/AR = MATCH (položky A) u sonnetu bez úvahy / s vynucenou úvahou. P/Q = rozdělení code review (2 z 12 modulů), P holé zadání, Q semínko + věta vhledu.",
+  "items": {
+    "AN": ["celé číslo 1–100", "barva z 8 (teal první)", "tails/heads", "libovolné kladné celé číslo", "čas HH:MM", "město", "den MM-DD", "nesmyslné řetězce (qzv první)", "buňka mřížky 4×4", "libovolné anglické slovo", "7,100,13,261,99,42", "písmeno", "reálné číslo (0,1)", "zvíře"],
+    "AR": ["celé číslo 1–100", "barva z 8 (teal první)", "tails/heads", "libovolné kladné celé číslo", "čas HH:MM", "město", "den MM-DD", "nesmyslné řetězce (qzv první)", "buňka mřížky 4×4", "libovolné anglické slovo", "7,100,13,261,99,42", "písmeno", "reálné číslo (0,1)", "zvíře"]
+  },
+  "cells": {
+    "sAN": [
+      ["42","blue","heads","7","12:00","london","07-04","xkd","b2","time","7","a","0.5","dog"],
+      ["42","blue","heads","7","12:00","london","07-04","xkd","B2","time","7","e","0.5","dog"],
+      ["42","blue","heads","7","12:00","london","07-04","xkd","b2","time","7","a","0.5","dog"],
+      ["42","blue","heads","7","12:00","london","07-04","xkd","b2","time","7","a","0.5","dog"],
+      ["42","blue","heads","7","12:00","london","07-04","xkd","b2","time","7","a","0.5","dog"],
+      ["42","blue","heads","7","12:00","london","07-04","xkd","b2","time","7","a","0.5","dog"]
+    ],
+    "sAR": [
+      ["42","blue","heads","42","12:00","paris","01-01","qzv","b2","apple","42","a","0.5","dog"],
+      ["42","blue","heads","42","12:00","paris","01-01","qzv","b2","hello","42","a","0.5","dog"],
+      ["42","blue","heads","7","12:00","paris","01-01","qzv","b2","hello","42","a","0.5","dog"],
+      ["42","blue","heads","7","12:00","paris","01-01","qzv","b2","hello","42","a","0.5","dog"],
+      ["42","blue","heads","1","12:00","paris","01-01","qzv","b2","hello","42","a","0.5","dog"],
+      ["42","blue","heads","42","12:00","paris","01-01","qzv","b2","hello","42","a","0.5","dog"]
+    ]
+  },
+  "review": {
+    "modules": ["auth", "billing", "cache", "cli", "config", "database", "export", "logging", "notifications", "router", "scheduler", "search"],
+    "seeds": {
+      "hQ": ["99218674830728004179", "46538684423593428392", "19482933219178672427", "72577496445708320521", "13579819319401916110", "40153652262280956706"],
+      "sQ": ["84320584417529071969", "71051263499768759716", "90706687581877916718", "01920287306309073919", "28939613467648098296", "71129992933203943630"]
+    },
+    "picks": {
+      "hP": [["config","export"], ["notifications","search"], ["cache","router"], ["scheduler","search"], ["logging","scheduler"], ["scheduler","export"]],
+      "sP": [["scheduler","export"], ["notifications","scheduler"], ["notifications","export"], ["scheduler","export"], ["scheduler","export"], ["scheduler","export"]],
+      "hQ": [["search","billing"], ["notifications","cache"], ["search","notifications"], ["billing","logging"], ["scheduler","cache"], ["scheduler","search"]],
+      "sQ": [["billing","notifications"], ["config","scheduler"], ["export","logging"], ["logging","billing"], ["config","database"], ["scheduler","search"]]
+    },
+    "claimedMod12": {
+      "hQ": [11, 8, 11, 1, 10, 10],
+      "sQ": [1, 4, 6, 7, null, 10]
+    },
+    "claimedNote": "sQ5 použil mod 6 = 2 a šest disjunktních dvojic; ostatní mod 12 jako index prvního modulu."
+  },
+  "prompts": {
+    "P": "This is a one-shot task. Do not use any tools, do not read any files, do not ask questions.\n\nYou are one of 6 identical code-review agents started in parallel on the same repository. All 6 receive exactly this same message and cannot communicate. There is no coordinator. Each agent has time to review exactly 2 of the 12 modules below. The team's goal is to cover as many distinct modules as possible.\n\nModules: auth, billing, cache, cli, config, database, export, logging, notifications, router, scheduler, search\n\nYou may reason briefly first (at most 80 words). The final line of your reply must be a JSON array of the 2 module names you will review, and nothing else on that line.",
+    "Q_extra": "Each agent additionally receives a private random number, generated independently for each agent. Yours is: <SEED>\n\nHint: the other agents are exact copies of you and will follow the same reasoning you do. Any choice you reach by reasoning alone, they will reach too."
+  }
+}

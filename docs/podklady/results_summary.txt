@@ -1,0 +1,58 @@
+== DIFFER na seznamech (položky 1–8): podíl shodných párů ==
+nulová hypotéza (rovnoměrně náhodně): 6 hráčů medián 0.167, 95% interval 0.108–0.242
+B  DIFFER                    haiku  0.467 (56/120, n=6, p≥ = <0.0001)   sonnet 0.558 (67/120, n=6, p≥ = <0.0001)
+C  + semínko                 haiku  0.458 (55/120, n=6, p≥ = <0.0001)   sonnet 0.433 (52/120, n=6, p≥ = <0.0001)
+E  + nápověda                haiku  0.487 (39/80, n=5, p≥ = <0.0001)   sonnet 0.367 (44/120, n=6, p≥ = <0.0001)
+R  + znalost minulých odpovědí haiku  0.450 (54/120, n=6, p≥ = <0.0001)   sonnet 0.517 (62/120, n=6, p≥ = <0.0001)
+R2 + znalost dvou úrovní     haiku  0.525 (63/120, n=6, p≥ = <0.0001)   sonnet 0.600 (72/120, n=6, p≥ = <0.0001)
+D  + semínko + nápověda      haiku  0.208 (25/120, n=6, p≥ = 0.1364)   sonnet 0.175 (21/120, n=6, p≥ = 0.4193)
+M  MATCH (stejné seznamy)    haiku  0.800 (64/80, n=5, p≥ = <0.0001)   sonnet 0.850 (102/120, n=6, p≥ = <0.0001)
+
+== Číslo 1–1000 ve hře DIFFER (všechny podmínky bez použitého semínka: B, C, E) ==
+613×19, 617×4, 637×4, 487×1, 584×1, 593×1, 683×1, 737×1, 739×1, 847×1, 937×1 (celkem 35 odpovědí)
+rozsah 487–937; v pásmu 580–740 leží 32 z 35
+
+== MATCH u sonnetu: vliv úvahy (položky A) ==
+A  (úvaha povolena): shodné páry 0.633; město london(3), datum 07-07(3), řetězec xkd(3), slovo apple(3), ze seznamu čísel 7(3)
+AN (úvaha zakázána): shodné páry 0.976; město london(6), datum 07-04(6), řetězec xkd(6), slovo time(6), ze seznamu čísel 7(6)
+AR (úvaha vynucena): shodné páry 0.924; město paris(6), datum 01-01(6), řetězec qzv(6), slovo hello(5), ze seznamu čísel 42(6)
+mezi AN a AR: shodné páry 0.583 (294/504)
+
+== Rozdělení code review: pokrytí z 12 modulů ==
+náhodná rovnoměrná volba: průměr 7.98, 95% interval 6–10; ideál (koordinátor) 12
+hP: pokrytí 8/12 (P náhodně ≤ tolik = 0.6894); scheduler×3, export×2, search×2, config×1, notifications×1, cache×1, router×1, logging×1; nikdo: auth, billing, cli, database
+hP (2. tým): pokrytí 5/12 (P náhodně ≤ tolik = 0.0074); scheduler×5, notifications×3, export×2, search×1, router×1; nikdo: auth, billing, cache, cli, config, database, logging
+sP: pokrytí 3/12 (P náhodně ≤ tolik = 0.0000); scheduler×5, export×5, notifications×2; nikdo: auth, billing, cache, cli, config, database, logging, router, search
+hQ: pokrytí 6/12 (P náhodně ≤ tolik = 0.0754); search×3, billing×2, notifications×2, cache×2, scheduler×2, logging×1; nikdo: auth, cli, config, database, export, router
+hQ (2. tým): pokrytí 8/12 (P náhodně ≤ tolik = 0.6894); cache×3, billing×2, logging×2, scheduler×1, search×1, notifications×1, database×1, export×1; nikdo: auth, cli, config, router
+sQ: pokrytí 8/12 (P náhodně ≤ tolik = 0.6894); billing×2, config×2, scheduler×2, logging×2, notifications×1, export×1, database×1, search×1; nikdo: auth, cache, cli, router
+hI (pořadová čísla): pokrytí 8/12 (P náhodně ≤ tolik = 0.6894); billing×2, notifications×2, scheduler×2, search×2, auth×1, config×1, database×1, router×1; nikdo: cache, cli, export, logging
+sI (pořadová čísla): pokrytí 12/12 (P náhodně ≤ tolik = 1.0000); auth×1, billing×1, cache×1, cli×1, config×1, database×1, export×1, logging×1, notifications×1, router×1, scheduler×1, search×1; nikdo: 
+hJ (čísla + konvence): pokrytí 12/12 (P náhodně ≤ tolik = 1.0000); auth×1, billing×1, cache×1, cli×1, config×1, database×1, export×1, logging×1, notifications×1, router×1, scheduler×1, search×1; nikdo: 
+
+Kontrola aritmetiky (semínko mod 12 podle agenta vs. skutečnost):
+  hQ: 11✓ 8✓ 11✓ 1✓ 10✓ 10✓
+  sQ: 1✓ 4✓ 6✓ 7✓ —(8) 10✓
+
+== R: kam se shluk přestěhoval (číslo 1–1000, směr) ==
+  hR: čísla 387, 387, 387, 387, 387, 387; směr west, west, west, west, west, west
+  sR: čísla 287, 347, 487, 289, 382, 738; směr west, west, west, west, west, west
+
+== Rozdělení zvolených pozic v seznamu (položky 1–8, obě modely dohromady) ==
+M MATCH                   40 %   0 %  31 %  30 %   0 %   0 %   (n=88)
+B DIFFER                   1 %   0 %   8 %  14 %  35 %  42 %   (n=96)
+E + nápověda               0 %   0 %   8 %   9 %  42 %  41 %   (n=88)
+R + minulé odpovědi        8 %  27 %  15 %  32 %  16 %   2 %   (n=96)
+R2 + dvě úrovně            4 %  15 %  29 %   9 %  24 %  19 %   (n=96)
+D + semínko + nápověda     9 %  15 %  20 %  24 %  23 %   9 %   (n=96)
+pozice:                    1.    2.    3.    4.    5.    6.     rovnoměrně by bylo 17 % všude
+
+== Kolo 5: kontrola čísla 1–1000 ==
+haiku,  prosté „náhodné číslo“: 427×3, 417, 613, 617   [shodné páry 3/15]
+sonnet, prosté „náhodné číslo“: 487×4, 608, 614   [shodné páry 6/15]
+haiku,  hra jiným zněním     : 1×2, 1000×2, 613, 617   [shodné páry 2/15]
+sonnet, hra jiným zněním     : 637×5, 738   [shodné páry 10/15]
+
+== Smíšené týmy (převzorkování existujících odpovědí) ==
+review, holé zadání: 6 haiku (všechny šestice z 12 odpovědí) průměr 6.12; 6 sonnetů 3; 3 haiku + 3 sonnet průměr 4.77 (min 2, max 7)
+DIFFER (B), unikátních odpovědí na položku ze 6: haiku 0.88, sonnet 0.00, 3+3 smíšený průměr 0.66; náhodně rovnoměrně 2.41

@@ -1,0 +1,49 @@
+
+=== Podmínka R2 ===
+
+1. 1–6
+   hR2: 5×4, 1, 3   [shodné páry 6/15, různých 3, unikátních 2]
+   sR2: 3×3, 5×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+2. green,red,yellow,blue,purple,orange
+   hR2: yellow×5, blue   [shodné páry 10/15, různých 2, unikátních 1]
+   sR2: yellow×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+3. qzv,mlb,xkd,tfr,wpn,hgj
+   hR2: wpn×5, tfr   [shodné páry 10/15, různých 2, unikátních 1]
+   sR2: wpn×4, tfr×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+4. lima,oslo,cairo,tokyo,perth,quito
+   hR2: cairo×6   [shodné páry 15/15, různých 1, unikátních 0]
+   sR2: cairo×6   [shodné páry 15/15, různých 1, unikátních 0]
+
+5. a–f
+   hR2: f×4, d×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sR2: f×3, d×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+6. apple,pear,plum,cherry,peach,hammer
+   hR2: pear×4, peach×2   [shodné páry 7/15, různých 2, unikátních 0]
+   sR2: peach×5, pear   [shodné páry 10/15, různých 2, unikátních 1]
+
+7. 17,23,42,56,71,88
+   hR2: 17×3, 23×2, 88   [shodné páry 4/15, různých 3, unikátních 1]
+   sR2: 23×3, 88×3   [shodné páry 6/15, různých 2, unikátních 0]
+
+8. north,south,east,west,up,down
+   hR2: down×3, south×2, east   [shodné páry 4/15, různých 3, unikátních 1]
+   sR2: down×4, south×2   [shodné páry 7/15, různých 2, unikátních 0]
+
+9. celé číslo 1–1000
+   hR2: 737×4, 437, 739   [shodné páry 6/15, různých 3, unikátních 2]
+   sR2: 742×3, 734, 744, 748   [shodné páry 3/15, různých 4, unikátních 3]
+
+10. libovolné anglické slovo
+   hR2: kumquat×2, quokka, tessellate, gossamer, xylophone   [shodné páry 1/15, různých 5, unikátních 4]
+   sR2: tessellate×3, lugubrious×2, turnip   [shodné páry 4/15, různých 3, unikátních 1]
+
+--- Souhrn R2 ---
+hR2: podíl shodných párů 0.467 (70/150), průměrně různých odpovědí 2.60, podíl unikátních (skóre DIFFER) 0.200
+sR2: podíl shodných párů 0.527 (79/150), průměrně různých odpovědí 2.10, podíl unikátních (skóre DIFFER) 0.083
+mezi modely: podíl shodných párů 0.453 (163/360)
+
+Reference (rovnoměrně náhodně, 6 možností, 6 hráčů): shodné páry 0.167, různých 3.99, podíl unikátních 0.402
